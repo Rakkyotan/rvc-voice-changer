@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="配信用のWindows向けリアルタイムRVCボイスチェンジャー。自分のRVCモデルを使って、変換した声をOBSなどに送れます。">
+  <meta name="theme-color" content="#165650">
+  <title>RVC軽量高速ボイスチェンジャー</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="window">
+    <header class="window-bar">
+      <a class="brand" href="./">
+        <span class="signal-icon" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+        RVC軽量高速ボイスチェンジャー
+      </a>
+      <span class="window-version">Windows版 v1.0.4</span>
+    </header>
+    <nav class="menu" aria-label="ページ内メニュー">
+      <a href="#download">ダウンロード</a>
+      <a href="#performance">計測結果</a>
+      <a href="#setup">使い方</a>
+    </nav>
+
+    <main>
+      <section class="hero" id="download" aria-labelledby="title">
+        <div class="hero-copy">
+          <p class="platform"><span aria-hidden="true"></span> Windows<span class="separator">/</span>NVIDIA CUDA</p>
+          <h1 id="title">RVC軽量高速<br>ボイスチェンジャー</h1>
+          <p class="intro">いつものRVCモデルで、配信やコラボの声をリアルタイムに変換。マイクの声を変えて、そのままOBSへ。</p>
+          <div class="actions">
+            <a class="button primary" href="./RVC-Lite-Windows-v1.0.4-beta.zip" download>Windows版をダウンロード</a>
+            <a class="button" href="#setup">導入手順</a>
+          </div>
+          <p class="version-note">v1.0.4 無料β <span aria-hidden="true">·</span> ZIP <span aria-hidden="true">·</span> 日本語UI</p>
+        </div>
+        <figure class="portrait">
+          <div class="portrait-stage">
+            <img src="./chii.webp" alt="白い衣装を着た、ちぃちゃんの立ち絵" width="524" height="850" fetchpriority="high">
+          </div>
+          <figcaption>制作　ちぃちゃん</figcaption>
+        </figure>
+      </section>
+
+      <section class="panel performance" id="performance" aria-labelledby="performance-title">
+        <div class="section-heading">
+          <h2 id="performance-title">Windows版の計測結果</h2>
+          <p>GeForce RTX 4070 Ti <span aria-hidden="true">·</span> 2026年11月23日</p>
+        </div>
+        <div class="performance-grid">
+          <div class="metric">
+            <span class="metric-label">RVC変換 p95</span>
+            <strong>16.5–22.8 <span>ms</span></strong>
+            <span class="metric-caption">高速設定で録画した画面の表示範囲</span>
+          </div>
+          <dl class="condition">
+            <div><dt>測定した版</dt><dd>v1.0.3</dd></div>
+            <div><dt>設定</dt><dd>PM / FP16 / CUDA Graph / 高速化オン</dd></div>
+            <div><dt>音声ブロック / 参照</dt><dd>80 ms / 1200 ms</dd></div>
+          </dl>
+        </div>
+        <p class="footnote">p95は直近100ブロックの処理時間の95パーセンタイルです。マイクからOBSまでの遅延と、RTX 3060での動作は未計測です。配布版v1.0.4は変換エンジンを引き継いでいます。</p>
+      </section>
+
+      <section class="panel setup" id="setup" aria-labelledby="setup-title">
+        <h2 id="setup-title">導入手順</h2>
+        <p>64ビット版Windows、CUDA対応のNVIDIA GPU、Python 3.12（64ビット）、RVC v1/v2の声モデルを用意します。</p>
+        <ol>
+          <li>ZIPを展開して <code>Start-RVC-Lite.cmd</code> を開きます。</li>
+          <li>初回セットアップを実行し、使う声の <code>.pth</code> ファイルを選びます。</li>
+          <li>マイクと出力先を選んで開始します。OBSに送る場合は、仮想オーディオケーブルを出力先に指定します。</li>
+        </ol>
+        <p class="footnote">初回セットアップにはインターネット接続と数GBの空き容量が必要です。詳しい手順はZIPに同梱しています。</p>
+      </section>
+    </main>
+
+    <footer class="status-bar">
+      <span>制作　ちぃちゃん</span>
+      <nav aria-label="作者のリンク">
+        <a href="https://x.com/Chii_chan_nel">X</a>
+        <a href="https://www.youtube.com/channel/UC0UtkSBNer_Z5QtoMRK3FWg">YouTube</a>
+        <a href="https://github.com/Rakkyotan">GitHub</a>
+      </nav>
+    </footer>
+  </div>
+</body>
+</html>
