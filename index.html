@@ -15,7 +15,7 @@
         <span class="signal-icon" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
         RVC軽量高速ボイスチェンジャー
       </a>
-      <span class="window-version">Windows版 v1.0.5 試験β</span>
+      <span class="window-version">Windows版 v1.0.6</span>
     </header>
     <nav class="menu" aria-label="ページ内メニュー">
       <a href="#download">ダウンロード</a>
@@ -30,11 +30,11 @@
           <h1 id="title">RVC軽量高速<br>ボイスチェンジャー</h1>
           <p class="intro">いつものRVCモデルで、配信やコラボの声をリアルタイムに変換。マイクの声を変えて、そのままOBSへ。</p>
           <div class="actions">
-            <a class="button primary" href="./RVC-Lite-Windows-v1.0.5-LowLatency-beta1.zip" download>Windows版をダウンロード</a>
+            <a class="button primary" href="./RVC-Lite-Windows-v1.0.6.zip" download>Windows版 v1.0.6をダウンロード</a>
             <a class="button" href="#setup">導入手順</a>
           </div>
-          <p class="version-note">v1.0.5 低遅延試験β <span aria-hidden="true">·</span> ZIP <span aria-hidden="true">·</span> 日本語UI</p>
-          <p class="version-note"><a href="./RVC-Lite-Windows-v1.0.4-beta.zip" download>旧版 v1.0.4 無料βをダウンロード</a></p>
+          <p class="version-note">v1.0.6 無料β <span aria-hidden="true">·</span> ZIP <span aria-hidden="true">·</span> 日本語UI</p>
+          <p class="version-note">旧版 <a href="./RVC-Lite-Windows-v1.0.5-LowLatency-beta1.zip" download>v1.0.5 試験β</a> <span aria-hidden="true">·</span> <a href="./RVC-Lite-Windows-v1.0.4-beta.zip" download>v1.0.4 無料β</a></p>
         </div>
         <figure class="portrait">
           <div class="portrait-stage">
@@ -61,7 +61,7 @@
             <div><dt>音声ブロック / 参照</dt><dd>80 ms / 1200 ms</dd></div>
           </dl>
         </div>
-        <p class="footnote">p95は直近100ブロックの処理時間の95パーセンタイルです。掲載値はv1.0.3の変換処理時間です。v1.0.5試験βの実機での遅延と音声欠落は未計測です。</p>
+        <p class="footnote">p95は直近100ブロックの処理時間の95パーセンタイルです。掲載値はv1.0.3の変換処理時間です。v1.0.6での実機遅延は未計測です。</p>
       </section>
 
       <section class="panel setup" id="setup" aria-labelledby="setup-title">
@@ -73,9 +73,9 @@
           <li>マイクと出力先を選んで開始します。OBSに送る場合は、仮想オーディオケーブルを出力先に指定します。</li>
         </ol>
         <p class="footnote">初回セットアップにはインターネット接続と数GBの空き容量が必要です。詳しい手順はZIPに同梱しています。</p>
-        <h3>低遅延試験モード</h3>
-        <p>設定の「再生バッファ」で「低遅延試験（余裕40 ms）」を選びます。比較するときは、まず音声ブロックを200 msに設定してください。</p>
-        <p>一時的に処理が遅れたときも後続の再生時刻を固定し、間に合った部分を再生します。「欠落音声」の累積時間と、OBSの録画で実際の遅延や音切れを確認できます。</p>
+        <h3>効果音とエコー</h3>
+        <p>変換中に「チャイム」「正解」「チーン」「ちいちゃんす」を押すと、効果音がメイン出力に流れます。「エコー」をオンにすると、変換後の声に短い反響が加わります。</p>
+        <p>再生バッファは「標準」「安定（1ブロック追加）」「安定（2ブロック追加）」から選べます。効果音の出典とライセンスはZIP同梱のREADMEに掲載しています。</p>
       </section>
     </main>
 
